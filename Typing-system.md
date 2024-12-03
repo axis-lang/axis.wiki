@@ -1,14 +1,14 @@
-# Qualification (trailing syntax)
+# Qualification (trailing composition)
 
 ## Sequential access
-
-`.. T` is a sequence of T
-
+ - `.. V` is a sequence of V
 
 ## RandomAccess Indirection
-`[:] T` is a list of T
+ - `[] V` is a indirection of V
+ - `[:] V` is a list of V
+ - `[:,:]` is a matrix of V
+ - `[K] V` is a mapping of V by K
 
-## Time defered
-
-`rx T` is a source of T
-`tx T` is a sink of T
+## async or time defered
+ - `rx V` is a source of V
+ - `tx V` is a sink of V
